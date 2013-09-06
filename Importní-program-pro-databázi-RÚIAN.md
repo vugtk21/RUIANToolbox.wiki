@@ -1,0 +1,1 @@
+Tento repositář obsahuje importní program pro databázi RÚIAN.
