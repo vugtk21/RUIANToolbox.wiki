@@ -4,3 +4,10 @@ Z technologického hlediska je knihovna vytvořena v jazyku Python, aby bylo mo�
 
 # RÚIAN Downloader
 RÚIAN Downloader je jednoduchý nástroj určený k automatickému stahování dat z VDP v pravidelných intervalech. Pomocí jednoduché konfigurace umožňuje stahovat jak plnou datovou sadu, tak pouze aktualizační data od poslední aktualizace. Stažená data jsou rozbalena z archivu do dat ve formátu XML a připravena k importu do geodatabáze.  Modul může být nainstalován a provozován samostatně, případně nakonfigurován ke spouštění dalšího nástroje RÚIAN Importer. V této konfiguraci poskytuje ucelenou funkcionalitu zabezpečující aktuálnost lokální kopie databáze RÚIAN v prostředí internetu. Jestliže je kopie databáze umístěna v oddělené síti, umožňuje po ukončení stahování zaslat upozornění na E-mail o vhodnosti přenést data a provést aktualizaci. 
+
+## RÚIAN Importer
+RÚIAN Importer je komplexní nástroj umožňující po jednoduché konfiguraci vytvářet a aktualizovat kopii databáze RÚIAN z dat stažených z VDP. V případě použití mimo síť internet, je možné využít data RÚIAN umístěná v souborovém systému, případně je možné využít RÚIAN Downloader.
+Z důvodu zabezpečení maximální rychlosti a přenositelnosti  je knihovna postavena na využití rozhraní ANSI SQL při vytváření struktury databáze, pro vlastní naplňování (data injection) a tvorbu geometrie objektů používá přímý přístup optimalizovaný na daný databázový stroj.  
+
+## RÚIAN Web Services
+RÚIAN WebServices je komplexní implementace webových služeb nad replikou databáze  RÚIAN zaměřující se na využití adres v databázi. Webové služby jsou standardizovány v rozhraní REST a SOAP v souladu s metodikou ČÚZK.
