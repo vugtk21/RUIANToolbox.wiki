@@ -1,2 +1,0 @@
-# Oživení na Linuxu
-
